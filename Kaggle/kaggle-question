@@ -1,0 +1,80 @@
+📊 Basic Exploration
+
+Load the dataset and display the first 5 rows.
+
+Show the total number of observations (rows) and columns.
+
+Display the data types of all columns.
+
+Check if there are missing values in any column.
+
+Display summary statistics for Observed Length (m) and Observed Weight (kg).
+
+🔎 Filtering & Selection
+
+Retrieve all observations where Observed Length (m) is greater than 4.
+
+Find all crocodiles observed in India.
+
+Get all entries where Conservation Status is "Critically Endangered".
+
+Select only Common Name, Scientific Name, and Country/Region columns.
+
+Find all observations where Sex is "Female" and Age Class is "Adult".
+
+📂 Grouping & Aggregation
+
+Count how many observations exist per Country/Region.
+
+Find the average observed length grouped by Habitat Type.
+
+Find the maximum observed weight for each Family.
+
+Count the number of species (Scientific Name) observed per continent/country.
+
+Find the average observed length and weight grouped by Sex.
+
+📌 Sorting
+
+Sort all observations by Observed Length (m) in descending order.
+
+Sort observations by Country/Region and then by Observed Weight (kg).
+
+Display the top 5 heaviest crocodile observations.
+
+🧩 Advanced Filtering
+
+Find crocodiles that are longer than 5m but weigh less than 400kg.
+
+Get all entries where Observer Name starts with "Dr.".
+
+Find observations where Notes column contains the word "injury".
+
+Retrieve all observations made after "2020-01-01".
+
+Find species (Scientific Name) that were observed in more than one country.
+
+📊 Statistics & Derived Columns
+
+Calculate the mean, median, and standard deviation of Observed Length (m).
+
+Create a new column "Size Category":
+
+Small (<2m)
+
+Medium (2–4m)
+
+Large (>4m)
+Then count observations in each category.
+
+Find the correlation between Observed Length (m) and Observed Weight (kg).
+
+Which Age Class has the highest average observed weight?
+
+For each Conservation Status, find the average observed length.
+
+📈 Visualization
+
+Plot a histogram of Observed Length (m).
+
+Create a bar chart showing the number of observations per Habitat Type.
